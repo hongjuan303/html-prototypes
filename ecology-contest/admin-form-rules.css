@@ -2,3 +2,12 @@
 .admin .field small.field-validation-error{display:block;font-size:12px;line-height:1.5;color:#c62828;font-weight:400}
 .admin .field small.field-validation-error:empty{display:none}
 .field [aria-invalid="true"]{border-color:#d93025;box-shadow:0 0 0 1px #d9302515}
+
+.event-editor .config-access-note{color:#536274;margin:10px 0}
+.event-editor :is(input:not([type="file"],[type="checkbox"]),textarea,select):disabled,
+.event-editor .btn:disabled,.event-editor .image-upload-button:has(input:disabled){
+  background:#f1f3f5;border-color:#dce1e6;color:#606b78;opacity:1;cursor:not-allowed;
+}
+.event-editor input[type="checkbox"]:disabled{accent-color:#86909b;cursor:not-allowed}
+.event-editor .track-config label:has(> input[type="checkbox"]:disabled){color:#606b78}
+.event-editor .image-upload-button input:disabled{cursor:not-allowed}

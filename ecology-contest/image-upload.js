@@ -35,7 +35,7 @@ export function imageUploadControl(key,e,esc){
 export function bindImageUploads(form){
   const selected=new Map(),pending=new Map(),urls=new Set();
   let closed=false;
-  form.querySelectorAll('[data-image-upload]').forEach(input=>{
+  form.querySelectorAll('[data-image-upload]:enabled').forEach(input=>{
     input.addEventListener('change',async()=>{
       const file=input.files[0],key=input.dataset.imageUpload,control=input.closest('[data-image-control]'),error=control.querySelector('.image-upload-error');
       input.value='';if(!file)return;

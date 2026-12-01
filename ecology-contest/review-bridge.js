@@ -1,4 +1,4 @@
-import {pageNotes} from './review-notes.js?v=20261124-v2';
+import {pageNotes} from './review-notes.js?v=20261201-v1';
 
 const app=document.querySelector('#app'), modal=document.querySelector('#modal-root');
 const layer=document.createElement('div');
