@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="robots" content="noindex,nofollow">
+  <title>访问验证</title>
+  <link rel="icon" href="data:,">
+  <style>
+    *{box-sizing:border-box}
+    body{margin:0;min-height:100vh;display:grid;place-items:center;background:#f0f3f8;font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif;color:#1f2937}
+    .card{width:min(380px,calc(100vw - 32px));background:#fff;border:1px solid #e2e8f0;border-radius:10px;padding:30px 28px 26px;box-shadow:0 10px 30px rgba(15,23,42,.07)}
+    .lock-icon{width:42px;height:42px;border-radius:10px;background:#eff6ff;color:#2563eb;display:grid;place-items:center;font-size:20px;margin-bottom:16px}
+    h1{font-size:18px;font-weight:600;margin:0 0 6px;color:#111827}
+    p{font-size:13px;color:#64748b;margin:0 0 20px;line-height:1.5}
+    form{display:flex;flex-direction:column;gap:12px}
+    input{width:100%;height:40px;padding:0 12px;border:1px solid #cbd5e1;border-radius:6px;font-size:15px;letter-spacing:2px;outline:none;transition:border-color .15s}
+    input:focus{border-color:#2563eb;box-shadow:0 0 0 3px rgba(37,99,235,.12)}
+    button{height:40px;border:0;border-radius:6px;background:#2563eb;color:#fff;font-size:14px;font-weight:500;cursor:pointer;transition:background .15s}
+    button:hover{background:#1d4ed8}
+    button:disabled{background:#93c5fd;cursor:wait}
+    .err{font-size:12.5px;color:#dc2626;min-height:18px}
+    .boot{font-size:13px;color:#64748b;text-align:center;padding:18px 0}
+  </style>
+</head>
+<body>
+  <div class="card" id="gate-card">
+    <div class="boot" id="gate-boot">正在校验访问状态...</div>
+    <div id="gate-form-wrap" hidden>
+      <div class="lock-icon">🔒</div>
+      <h1>受保护的页面</h1>
+      <p>请输入访问口令查看内容</p>
+      <form id="gate-form">
+        <input id="gate-pwd" type="password" autocomplete="current-password" placeholder="请输入访问口令" required autofocus>
+        <button id="gate-btn" type="submit">验证并进入</button>
+        <div class="err" id="gate-err"></div>
+      </form>
+    </div>
+  </div>
+  <script src="../gate.js?v=2"></script>
+</body>
+</html>
